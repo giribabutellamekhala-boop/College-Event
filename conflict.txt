@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Event Status: Cancelled
+=======
+Event Status: Approved
+>>>>>>> feature-branch
